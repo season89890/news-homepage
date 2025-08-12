@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | News homepage</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="max-w-[1240px] mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <img src="assets/images/logo.svg" alt="" />
+        <img src="assets/images/icon-menu.svg" alt="" class="lg:hidden" />
+        <div class="hidden lg:block">
+          <ul class="lg:flex gap-8">
+            <li>
+              <a class="" href="">Home</a>
+            </li>
+            <li><a href="">New</a></li>
+            <li><a href="">Popular</a></li>
+            <li><a href="">Trending</a></li>
+            <li><a href="">Categories</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="max-w-[1240px] mx-auto px-6 py-4">
+        <div class="flex flex-col lg:flex-row gap-4">
+          <div class="flex flex-col">
+            <div>
+              <img
+                src="assets/images/image-web-3-desktop.jpg"
+                alt=""
+                class="w-full hidden lg:block flex-1 object-cover"
+              />
+              <img
+                src="assets/images/image-web-3-mobile.jpg"
+                alt=""
+                class="lg:hidden w-full"
+              />
+            </div>
+
+            <div class="flex flex-col lg:flex-row">
+              <div>
+                <h1 class="text-[2.5rem] my-4 font-bold">
+                  The Bright Future of Web 3.0?
+                </h1>
+              </div>
+              <div class="">
+                <p
+                  class="mb-6 leading-relaxed text-[var(--Darkgrayishblue)] mt-6"
+                >
+                  We dive into the next evolution of the web that claims to put
+                  the power of the platforms back into the hands of the people.
+                  But is it really fulfilling its promise?
+                </p>
+                <a href="" class="bg-[var(--Softred)] px-6 py-2 font-bold"
+                  >Read More</a
+                >
+              </div>
+            </div>
+          </div>
+          <div>
+            <aside class="bg-[var(--Verydarkblue)] text-white p-6">
+              <h2 class="text-[var(--Softorange)] font-bold text-3xl mb-4">
+                New
+              </h2>
+              <div class="border-b border-[var(--Darkgrayishblue)] py-4">
+                <h3 class="font-bold">Hydrogen VS Electric Cars</h3>
+                <p class="text-[var(--Darkgrayishblue)] text-sm">
+                  Will hydrogen-fueled cars ever catch up to EVs?
+                </p>
+              </div>
+              <div class="border-b border-[var(--Darkgrayishblue)] py-4">
+                <h3 class="font-bold">The Downsides of AI Artistry</h3>
+                <p class="text-[var(--Darkgrayishblue)] text-sm">
+                  What are the possible adverse effects of on-demand AI image
+                  generation?
+                </p>
+              </div>
+              <div class="border-b border-[var(--Darkgrayishblue)] py-4">
+                <h3 class="font-bold">Is VC Funding Drying Up?</h3>
+                <p class="text-[var(--Darkgrayishblue)] text-sm">
+                  Private funding by VC firms is down 50% YOY. We take a look at
+                  what that means.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div
+          class="max-w-[1240px] mx-auto px-6 py-4 flex flex-col lg:flex-row gap-5"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-[40%]">
+              <img
+                src="assets/images/image-retro-pcs.jpg"
+                alt=""
+                class="w-full"
+              />
+            </div>
+
+            <div class="w-[60%]">
+              <span class="text-[var(--Softred)] text-2xl md:text-4xl font-bold"
+                >01</span
+              >
+              <h4 class="font-bold md:text-2xl lg:text-sm">
+                Reviving Retro PCs
+              </h4>
+              <p
+                class="text-[var(--Darkgrayishblue)] text-sm md:text-2xl lg:text-sm"
+              >
+                What happens when old PCs are given modern upgrades?
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-[40%]">
+              <img
+                src="assets/images/image-top-laptops.jpg"
+                alt=""
+                class="w-full"
+              />
+            </div>
+
+            <div class="w-[60%]">
+              <span
+                class="text-[var(--Softred)] text-2xl md:text-4xl font-bold mb-4"
+                >02</span
+              >
+              <h4 class="font-bold md:text-2xl lg:text-sm">
+                Top 10 Laptops of 2022
+              </h4>
+              <p
+                class="text-[var(--Darkgrayishblue)] text-xl md:text-2xl lg:text-sm"
+              >
+                Our best picks for various needs and budgets.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-[40%]">
+              <img
+                src="assets/images/image-gaming-growth.jpg"
+                alt=""
+                class="w-full"
+              />
+            </div>
+
+            <div class="w-[60%]">
+              <span
+                class="text-[var(--Softred)] text-2xl md:text-4xl font-bold mb-4"
+                >03</span
+              >
+              <h4 class="font-bold md:text-2xl lg:text-sm">
+                The Growth of Gaming
+              </h4>
+              <p
+                class="text-[var(--Darkgrayishblue)] text-sm md:text-2xl lg:text-sm"
+              >
+                How the pandemic has sparked fresh opportunities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
